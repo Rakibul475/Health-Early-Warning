@@ -1,5 +1,7 @@
 # Early illness warning from wearables
 
+[![Run](https://github.com/Rakibul475/Health-Early-Warning/actions/workflows/run.yml/badge.svg)](https://github.com/Rakibul475/Health-Early-Warning/actions/workflows/run.yml)
+
 Smartwatches and rings record resting heart rate, heart-rate variability (HRV), skin temperature, sleep and steps every day. Studies during COVID-19 found that resting heart rate rises, HRV falls and skin temperature climbs a few days **before** people feel sick ([Mishra et al., Nature Biomedical Engineering 2020](https://www.nature.com/articles/s41551-020-00640-6); [Quer et al., Nature Medicine 2021](https://www.nature.com/articles/s41591-020-1123-x)). This project builds an early-warning system on that idea and asks: **how many illnesses can we flag 1–3 days before symptoms, without drowning people in false alarms?**
 
 ## Results (100 people never seen in training, synthetic data)
