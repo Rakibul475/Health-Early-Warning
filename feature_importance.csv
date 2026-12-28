@@ -1,0 +1,17 @@
+,importance
+temp_dev_z,0.096
+rhr_z,0.0468
+temp_dev_z_3d,0.0466
+rhr_z_3d,0.0155
+sleep_min_z_3d,0.0075
+log_hrv_z,0.0073
+log_hrv_z_3d,0.0055
+sleep_min_z,0.0053
+temp_dev_z_trend,0.0043
+log_steps_z_3d,0.0018
+sleep_min_z_trend,0.0011
+log_steps_z_trend,0.0004
+log_hrv_z_trend,0.0003
+rhr_z_trend,0.0002
+weekend,0.0001
+log_steps_z,0.0

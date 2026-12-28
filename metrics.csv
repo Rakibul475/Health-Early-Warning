@@ -1,0 +1,4 @@
+detector,pr_auc,illnesses_caught,false_alarms_per_person_month,median_days_warning
+Z-score rule (resting HR),0.051,0.2,0.501,1.0
+Isolation forest (unsupervised),0.057,0.239,0.501,1.0
+Gradient boosting (supervised),0.255,0.566,0.501,2.0

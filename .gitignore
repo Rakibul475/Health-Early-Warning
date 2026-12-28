@@ -1,0 +1,4 @@
+wearables_synthetic.csv
+__pycache__/
+*.pyc
+.venv/
